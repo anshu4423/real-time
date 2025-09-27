@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>LOGIN FORM</title>
+        <link rel="stylesheet" href="style.css"> 
+    </head>
+
+    <body>
+        <h1>REAL TIME VALIDATON USING JS</h1>
+        <hr>
+        <form id="loginform" onsubmit="validate(event)">
+            <!-- FIELDSET GRUOPS RELATED ELEMENTS IN A FORM -->
+             <fieldset>
+
+                <!-- EMAIL INPUT FIELD -->
+                <div>
+                    <label for="email">EMAIL:</label>
+                    <input type="email" id="email" name="email">
+                </div>
+
+                <!-- PASSWORD INPUT FIELD WITH A MINIMUM LENGTH REQUIREMENT -->
+                 <div>
+                    <label for="password">PASSWORD</label>
+                    <!-- minlenght attribute ensures the password is at least 8 characters long -->
+                    <input type="password" id="password" name="password" minlength="8">
+                 </div>
+
+                 <!-- Age input field with minimum and maximum value requirements -->
+                <div>
+                    <label for="age">AGE:</label>
+                    <!-- min and max attributes define the acceptable range of ages -->
+                     <input type="number" id="age" name="age" min="1o" max="100">
+                </div>
+
+                <!-- Sumbit button for the form -->
+                 <button type="submit">LOGIN</button>
+
+             </fieldset>
+        </form>
+
+        <!-- Div for displaying validation messages -->
+         <div id="messages"></div>
+
+        <!-- Link to the external javascript file -->
+         <script src="script.js"></script>
+    </body>
+</html>
